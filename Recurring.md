@@ -1,4 +1,4 @@
-![Recurring invoices page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-page.png)
+![Recurring invoices page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-page.png)
 
 ## Recurring Invoices Overview
 
@@ -6,7 +6,7 @@ Recurring invoices let you automate billing for retainer clients or subscription
 
 ## Creating a Recurring Invoice
 
-![Add recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-add-dialog.png)
+![Add recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-add-dialog.png)
 
 1. Navigate to **Recurring** from the sidebar.
 2. Click **Create Recurring Invoice**.
@@ -22,7 +22,7 @@ Recurring invoices let you automate billing for retainer clients or subscription
 
 ## Frequency Options
 
-![Frequency dropdown in recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-add-dialog.png)
+![Frequency dropdown in recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-add-dialog.png)
 
 Choose how often invoices are generated:
 
@@ -38,7 +38,7 @@ Choose how often invoices are generated:
 
 ## Fixed Line Items
 
-![Line items section in recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-dialog-options.png)
+![Line items section in recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-dialog-options.png)
 
 Add line items that appear on every generated invoice:
 
@@ -51,7 +51,7 @@ These items are copied to each generated invoice exactly as configured.
 
 ## Including Unbilled Time and Expenses
 
-![Unbilled time and expenses checkboxes](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-dialog-options.png)
+![Unbilled time and expenses checkboxes](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-dialog-options.png)
 
 Recurring invoices can automatically pull in unbilled work:
 
@@ -71,7 +71,7 @@ Enable **Include Unbilled Expenses** to add billable expenses for the client. On
 
 ## Tax, Notes, and Payment Terms
 
-![Tax, notes, and payment terms fields](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-dialog-bottom.png)
+![Tax, notes, and payment terms fields](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-dialog-bottom.png)
 
 Configure these settings on the recurring template:
 
@@ -81,7 +81,7 @@ Configure these settings on the recurring template:
 
 ## Auto-Send
 
-![Auto-send toggle in recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-dialog-bottom.png)
+![Auto-send toggle in recurring invoice dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-dialog-bottom.png)
 
 Toggle the **Auto-Send** switch to control what happens when an invoice is generated:
 
@@ -92,7 +92,7 @@ Toggle the **Auto-Send** switch to control what happens when an invoice is gener
 
 ## Generating an Invoice Now
 
-![Recurring invoice row menu with Generate Now option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-row-menu.png)
+![Recurring invoice row menu with Generate Now option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-row-menu.png)
 
 You do not have to wait for the schedule. To generate an invoice immediately:
 
@@ -104,7 +104,7 @@ This is useful for testing your template or when a client requests an early invo
 
 ## Activating and Deactivating
 
-![Row menu with activate and deactivate options](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-row-menu.png)
+![Row menu with activate and deactivate options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-row-menu.png)
 
 Recurring invoices can be toggled between Active and Inactive:
 
@@ -120,7 +120,7 @@ To change the status:
 
 ## Editing a Recurring Invoice
 
-![Row menu with edit option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-row-menu.png)
+![Row menu with edit option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-row-menu.png)
 
 1. Click the three-dot menu and select **Edit**.
 2. Update the frequency, line items, auto-send toggle, or any other settings.
@@ -130,7 +130,7 @@ Changes take effect on the next scheduled generation. Previously generated invoi
 
 ## Deleting a Recurring Invoice
 
-![Row menu with delete option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/recurring-row-menu.png)
+![Row menu with delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/recurring-row-menu.png)
 
 1. Click the three-dot menu and select **Delete**.
 2. Confirm the deletion.

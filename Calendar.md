@@ -1,4 +1,4 @@
-![Calendar page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-page.png)
+![Calendar page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-page.png)
 
 ## Calendar Overview
 
@@ -6,19 +6,19 @@ The Calendar page provides a visual timeline of your business activity. It combi
 
 ## View Modes
 
-![Calendar view mode tabs](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-page.png)
+![Calendar view mode tabs](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-page.png)
 
 Switch between two view modes using the tabs at the top:
 
 ### Month View
 
-![Calendar month view grid](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-page.png)
+![Calendar month view grid](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-page.png)
 
 Displays the full month as a grid. Each day cell shows colored dots representing events. Click on a day to open the detail panel.
 
 ### Week View
 
-![Calendar week view](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-week-view.png)
+![Calendar week view](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-week-view.png)
 
 Shows a seven-day view with more detail per day. Events are listed with descriptions and amounts. This is useful for reviewing a busy week.
 
@@ -26,7 +26,7 @@ Navigate between months or weeks using the left and right arrow buttons. The cur
 
 ## Event Types
 
-![Calendar with color-coded event types](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-page.png)
+![Calendar with color-coded event types](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-page.png)
 
 The calendar displays four types of events, each with a distinct color:
 
@@ -39,13 +39,13 @@ The calendar displays four types of events, each with a distinct color:
 
 ## Client Color Coding
 
-![Calendar showing client color coding](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-page.png)
+![Calendar showing client color coding](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-page.png)
 
 Events are color-coded by client. Each client is assigned a color (set on the Clients page) that appears as a dot or bar on calendar cells. This makes it easy to see which client dominates a given day or week.
 
 ## Day Detail Panel
 
-![Day detail panel](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-day-detail.png)
+![Day detail panel](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-day-detail.png)
 
 Click on any day in the calendar to open the detail panel on the right side. The panel shows all events for that day:
 
@@ -57,7 +57,7 @@ Click on any day in the calendar to open the detail panel on the right side. The
 
 ## Client Filtering
 
-![Client filter dropdown on calendar](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-client-filter.png)
+![Client filter dropdown on calendar](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-client-filter.png)
 
 Use the **Client** dropdown at the top of the calendar to filter events by client. Select "All" to see everything, or choose a specific client to focus on their activity.
 
@@ -86,7 +86,7 @@ PayMyBizz can push your time entries, invoice due dates, and recurring invoice s
 
 ### Draft Confirmation Workflow
 
-![Day detail panel showing draft review options](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/calendar-day-detail.png)
+![Day detail panel showing draft review options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-day-detail.png)
 
 For each imported Google Calendar event, the draft goes through a review workflow:
 

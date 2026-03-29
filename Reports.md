@@ -1,4 +1,4 @@
-![Reports page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/reports-page.png)
+![Reports page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/reports-page.png)
 
 ## Reports Overview
 
@@ -6,7 +6,7 @@ The Reports page gives you a high-level view of your business finances. It inclu
 
 ## Selecting a Period
 
-![Period selector on reports page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/reports-page.png)
+![Period selector on reports page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/reports-page.png)
 
 Use the controls at the top of the page to set the reporting period:
 
@@ -17,7 +17,7 @@ All data on the page updates automatically when you change the period.
 
 ## Tax Report
 
-![Tax report card with financial metrics](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/reports-tax-card.png)
+![Tax report card with financial metrics](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/reports-tax-card.png)
 
 The tax report card displays your key financial metrics for the selected period:
 
@@ -50,7 +50,7 @@ PayMyBizz provides tax estimates based on your business location:
 
 ## Monthly Breakdown Charts
 
-![Monthly breakdown chart](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/reports-chart.png)
+![Monthly breakdown chart](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/reports-chart.png)
 
 Below the tax report, a bar chart shows your monthly financial performance:
 
@@ -62,7 +62,7 @@ This visualization helps you identify seasonal trends and compare month-over-mon
 
 ## Data Export (CSV)
 
-![Reports export options](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/reports-export.png)
+![Reports export options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/reports-export.png)
 
 Export your data as CSV files for use in spreadsheets or accounting software:
 
@@ -86,7 +86,7 @@ This is useful for custom reporting, data migration, or integration with other t
 
 ## ZIP Export with Attachments
 
-![Export options including ZIP export](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/reports-export.png)
+![Export options including ZIP export](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/reports-export.png)
 
 For a complete backup that includes files:
 
@@ -101,7 +101,7 @@ This is useful for year-end backups, switching accounting tools, or providing re
 
 ## ZIP Import
 
-![Import section on export tab](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/reports-export.png)
+![Import section on export tab](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/reports-export.png)
 
 To restore data from a previous ZIP export:
 

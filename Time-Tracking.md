@@ -1,4 +1,4 @@
-![Time tracking page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-page.png)
+![Time tracking page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-page.png)
 
 ## Time Tracking Overview
 
@@ -6,7 +6,7 @@ The Time page lets you track every hour you work. You can start a live timer, ad
 
 ## Starting a Timer
 
-![Timer section](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-timer.png)
+![Timer section](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-timer.png)
 
 1. Navigate to **Time** from the sidebar.
 2. In the timer section at the top, fill in:
@@ -45,7 +45,7 @@ When you finally click **Stop**, the total duration includes all active sessions
 
 ## Manual Time Entry
 
-![Manual time entry form](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-manual-entry.png)
+![Manual time entry form](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-manual-entry.png)
 
 To log time for work you have already completed:
 
@@ -76,7 +76,7 @@ To confirm a draft, assign a client, project, and hourly rate, then click **Conf
 
 ## 15-Minute Rounding
 
-![Manual entry with 15-minute rounding](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-manual-entry.png)
+![Manual entry with 15-minute rounding](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-manual-entry.png)
 
 When adding manual entries, durations can be rounded to the nearest 15-minute increment. This is a common freelancer billing practice. For example:
 
@@ -88,7 +88,7 @@ When adding manual entries, durations can be rounded to the nearest 15-minute in
 
 ## Billable vs. Unbillable Time
 
-![Billable status toggle on time entries](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-billable-status.png)
+![Billable status toggle on time entries](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-billable-status.png)
 
 Each time entry has a billable flag:
 
@@ -99,7 +99,7 @@ Toggle the billable status when creating an entry or edit it later.
 
 ## Filtering and Viewing Entries
 
-![Time entries table](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-entries-table.png)
+![Time entries table](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-entries-table.png)
 
 The time entries table supports several filters:
 
@@ -125,13 +125,13 @@ Each entry in the table shows:
 
 ## Project Discount Auto-Apply
 
-![Time entries table showing discounted amounts](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-entries-table.png)
+![Time entries table showing discounted amounts](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-entries-table.png)
 
 When a time entry is linked to a project that has an active discount, the discount is automatically applied to the calculated amount. The table shows the discounted total, and the discount is reflected when the entry is included on an invoice.
 
 ## Editing a Time Entry
 
-![Edit time entry dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-edit-entry.png)
+![Edit time entry dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-edit-entry.png)
 
 1. Click the pencil icon on any entry row.
 2. Update the fields in the edit dialog.
@@ -141,7 +141,7 @@ When a time entry is linked to a project that has an active discount, the discou
 
 ## Bulk Operations
 
-![Bulk actions toolbar for time entries](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-bulk-actions.png)
+![Bulk actions toolbar for time entries](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-bulk-actions.png)
 
 For managing multiple entries at once:
 
@@ -155,7 +155,7 @@ For managing multiple entries at once:
 
 ## Deleting Time Entries
 
-![Bulk actions with delete option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/time-tracking-bulk-actions.png)
+![Bulk actions with delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-bulk-actions.png)
 
 Click the delete icon on an individual entry, or use bulk delete for multiple entries. A confirmation dialog appears before deletion.
 

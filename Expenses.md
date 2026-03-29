@@ -1,4 +1,4 @@
-![Expenses page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expenses-page.png)
+![Expenses page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expenses-page.png)
 
 ## Expense Tracking Overview
 
@@ -6,7 +6,7 @@ The Expenses page helps you log every business expense, attach receipt files, an
 
 ## Adding an Expense
 
-![Add expense dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expenses-add-dialog.png)
+![Add expense dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expenses-add-dialog.png)
 
 1. Navigate to **Expenses** from the sidebar.
 2. Click **Add Expense**.
@@ -36,11 +36,11 @@ PayMyBizz provides 10 built-in categories to organize your spending:
 | Insurance | Business insurance, liability coverage |
 | Other | Anything that does not fit above |
 
-![Editing an expense](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expense-edit-dialog.png)
+![Editing an expense](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expense-edit-dialog.png)
 
 ## Receipt Attachments
 
-![Expense edit dialog showing attachment area](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expense-edit-dialog.png)
+![Expense edit dialog showing attachment area](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expense-edit-dialog.png)
 
 Keep your receipts organized by attaching them directly to expense records:
 
@@ -55,7 +55,7 @@ To view an attachment, click the file icon on the expense row. To remove an atta
 
 ## Billable Expenses
 
-![Add expense dialog showing billable toggle](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expenses-add-dialog.png)
+![Add expense dialog showing billable toggle](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expenses-add-dialog.png)
 
 When an expense is marked as billable and associated with a client:
 
@@ -71,7 +71,7 @@ To mark an expense as billable:
 
 ## Editing an Expense
 
-![Expense row menu with edit option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expenses-row-menu.png)
+![Expense row menu with edit option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expenses-row-menu.png)
 
 1. Click the three-dot menu on the expense row.
 2. Select **Edit**.
@@ -82,7 +82,7 @@ You can change the category, amount, billable status, client/project association
 
 ## Deleting an Expense
 
-![Expense row menu with delete option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expenses-row-menu.png)
+![Expense row menu with delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expenses-row-menu.png)
 
 1. Click the three-dot menu on the expense row.
 2. Select **Delete**.
@@ -94,7 +94,7 @@ Deleting an expense also removes any attached receipt files.
 
 ## Viewing Expense Summary
 
-![Expense summary cards](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/expenses-summary-cards.png)
+![Expense summary cards](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/expenses-summary-cards.png)
 
 At the top of the Expenses page, summary cards show:
 

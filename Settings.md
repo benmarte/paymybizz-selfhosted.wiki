@@ -1,4 +1,4 @@
-![Settings page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-page.png)
+![Settings page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-page.png)
 
 ## Settings Overview
 
@@ -6,7 +6,7 @@ The Settings page is where you configure everything about your PayMyBizz account
 
 ## General / Business Info
 
-![General business info settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-page.png)
+![General business info settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-page.png)
 
 The General tab stores your core business information:
 
@@ -19,7 +19,7 @@ The General tab stores your core business information:
 
 ## Invoice Defaults
 
-![Invoice default settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-general-defaults.png)
+![Invoice default settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-general-defaults.png)
 
 The Invoice Defaults tab consolidates your invoicing configuration:
 
@@ -50,13 +50,13 @@ Reminders stop automatically after 3 are sent, after the invoice is paid, or if 
 
 ### Tax Rates Management
 
-![Tax rates settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-tax.png)
+![Tax rates settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-tax.png)
 
 Tax rates are managed directly within the Invoice Defaults tab. The `taxRates` table is the single source of truth for all tax rates used across PayMyBizz.
 
 #### Creating a Tax Rate
 
-![Creating a new tax rate](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-tax.png)
+![Creating a new tax rate](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-tax.png)
 
 1. In the Tax Rates section, click **Add Tax Rate**.
 2. Enter a **Name** (e.g., "State Sales Tax - 8%").
@@ -66,7 +66,7 @@ Tax rates are managed directly within the Invoice Defaults tab. The `taxRates` t
 
 #### Pre-loaded Tax Rates
 
-![Pre-loaded tax rates list](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-tax-rates-list.png)
+![Pre-loaded tax rates list](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-tax-rates-list.png)
 
 PayMyBizz includes reference tax rates for:
 
@@ -77,19 +77,19 @@ These are provided as reference. You can create custom rates that match your spe
 
 #### Setting a Default Rate
 
-![Setting a default tax rate](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-tax-rates-list.png)
+![Setting a default tax rate](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-tax-rates-list.png)
 
 Mark any tax rate as the default and it will be automatically applied when you create new invoices. You can always override it on individual invoices.
 
 #### Editing and Deleting Tax Rates
 
-![Editing and deleting tax rates](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-tax-rates-list.png)
+![Editing and deleting tax rates](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-tax-rates-list.png)
 
 Use the edit and delete buttons next to each tax rate. Deleting a tax rate does not affect invoices that already use it.
 
 ## Payment Method Configuration
 
-![Payment method settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-payment.png)
+![Payment method settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-payment.png)
 
 Configure your accepted payment methods and account details:
 
@@ -105,13 +105,13 @@ These details can be displayed on invoices so clients know how to pay you.
 
 ## Email Setup
 
-![Email settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-email.png)
+![Email settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-email.png)
 
 PayMyBizz supports two email providers for sending invoices and notifications:
 
 ### Gmail SMTP (Nodemailer)
 
-![Email provider configuration details](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-email-details.png)
+![Email provider configuration details](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-email-details.png)
 
 Use your Gmail account to send emails:
 
@@ -120,7 +120,7 @@ Use your Gmail account to send emails:
 
 ### Resend API
 
-![Resend API email configuration details](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-email-details.png)
+![Resend API email configuration details](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-email-details.png)
 
 Use the Resend service for transactional email:
 
@@ -131,13 +131,13 @@ Use the Resend service for transactional email:
 
 ## Appearance
 
-![Appearance settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-appearance.png)
+![Appearance settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-appearance.png)
 
 Customize the look and feel of your PayMyBizz dashboard:
 
 ### Theme
 
-![Theme selection options](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-appearance.png)
+![Theme selection options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-appearance.png)
 
 Choose from three theme options:
 
@@ -147,13 +147,13 @@ Choose from three theme options:
 
 ### Accent Color
 
-![Accent color picker](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-appearance.png)
+![Accent color picker](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-appearance.png)
 
 Pick from 8 accent colors to personalize your dashboard. The accent color is applied to buttons, links, active states, and other interactive elements throughout the app.
 
 ### Company Logo
 
-![Company logo upload](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-appearance-logo.png)
+![Company logo upload](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-appearance-logo.png)
 
 Upload your business logo:
 
@@ -168,7 +168,7 @@ Upload your business logo:
 
 ## Language Selection
 
-![Language settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-language.png)
+![Language settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-language.png)
 
 PayMyBizz supports 8 languages:
 
@@ -191,13 +191,13 @@ Translation coverage includes navigation, form labels, buttons, dashboard text, 
 
 ## Two-Factor Authentication (2FA)
 
-![Two-factor authentication security settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-security.png)
+![Two-factor authentication security settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-security.png)
 
 Add an extra layer of security to your account with TOTP-based two-factor authentication.
 
 ### Setting Up 2FA
 
-![Setting up two-factor authentication](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-security.png)
+![Setting up two-factor authentication](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-security.png)
 
 1. Open the **2FA** tab in Settings.
 2. Click **Set Up 2FA**.
@@ -208,7 +208,7 @@ Add an extra layer of security to your account with TOTP-based two-factor authen
 
 ### Recovery Codes
 
-![2FA recovery codes](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-security.png)
+![2FA recovery codes](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-security.png)
 
 After enabling 2FA, you receive a set of recovery codes. These are one-time-use codes that let you access your account if you lose your authenticator device.
 
@@ -218,7 +218,7 @@ After enabling 2FA, you receive a set of recovery codes. These are one-time-use 
 
 ### Disabling 2FA
 
-![Disabling two-factor authentication](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-security.png)
+![Disabling two-factor authentication](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-security.png)
 
 1. Go to the 2FA tab in Settings.
 2. Click **Disable 2FA**.
@@ -226,7 +226,7 @@ After enabling 2FA, you receive a set of recovery codes. These are one-time-use 
 
 ## Data Import and Export
 
-![Data management settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-data.png)
+![Data management settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-data.png)
 
 The **Data** tab in Settings provides tools to export and import your organization's data.
 
@@ -234,7 +234,7 @@ The **Data** tab in Settings provides tools to export and import your organizati
 
 Click **Export Database** to download a ZIP archive containing all your data and file attachments. After the export completes, a dialog prompts you to back up your **encryption key**:
 
-![Export encryption key backup dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-data-export-key-password.png)
+![Export encryption key backup dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-data-export-key-password.png)
 
 Your encryption key protects sensitive data at rest (OAuth tokens, payment credentials, API keys). To reveal and copy it:
 
@@ -250,7 +250,7 @@ You can skip the key backup dialog if you already have your key saved.
 
 Click **Import Data** and select a `.zip` or `.json` export file. An import dialog appears:
 
-![Import dialog with merge/replace and migration key](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-data-import-dialog.png)
+![Import dialog with merge/replace and migration key](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-data-import-dialog.png)
 
 Choose your import mode:
 

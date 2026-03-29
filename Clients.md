@@ -1,4 +1,4 @@
-![Clients page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/clients-page.png)
+![Clients page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/clients-page.png)
 
 ## Client Management Overview
 
@@ -6,7 +6,7 @@ The Clients page is where you manage everyone you do business with. Each client 
 
 ## Adding a New Client
 
-![Add client dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/clients-add-dialog.png)
+![Add client dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/clients-add-dialog.png)
 
 1. Navigate to **Clients** from the sidebar.
 2. Click the **Add Client** button.
@@ -29,17 +29,17 @@ The Clients page is where you manage everyone you do business with. Each client 
 
 ### Billing Settings
 
-![Client billing settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/client-edit-billing.png)
+![Client billing settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/client-edit-billing.png)
 
 - **Hourly Rate** — The default rate used when you track time for this client. Individual projects can override this rate.
 - **Monthly Budget** — Set a retainer amount. PayMyBizz calculates available hours based on this budget and the hourly rate, and tracks usage on the dashboard.
 - **Currency** — Choose from 25+ supported currencies (USD, EUR, GBP, CAD, AUD, JPY, CHF, CNY, KRW, BRL, MXN, INR, and more).
 
-![Edit client dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/client-edit-dialog.png)
+![Edit client dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/client-edit-dialog.png)
 
 ## Editing a Client
 
-![Client row menu with edit and delete options](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/clients-row-menu.png)
+![Client row menu with edit and delete options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/clients-row-menu.png)
 
 1. Find the client in the table.
 2. Click the three-dot menu on the right side of their row.
@@ -49,7 +49,7 @@ The Clients page is where you manage everyone you do business with. Each client 
 
 ## Client Notes and Activity
 
-![Client notes tab](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/client-notes-tab.png)
+![Client notes tab](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/client-notes-tab.png)
 
 Each client has an Activity tab where you can keep a running log of interactions:
 
@@ -64,7 +64,7 @@ Notes are displayed in reverse chronological order with timestamps. Use them to 
 
 ## Activating and Deactivating Clients
 
-![Client edit dialog showing status dropdown](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/client-edit-dialog.png)
+![Client edit dialog showing status dropdown](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/client-edit-dialog.png)
 
 Clients can be set to **Active** or **Inactive** status:
 
@@ -81,7 +81,7 @@ To change a client's status:
 
 ## Client Table Features
 
-![Clients table with search, filters, and status badges](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/clients-page.png)
+![Clients table with search, filters, and status badges](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/clients-page.png)
 
 The clients table displays all your clients with key information at a glance:
 
@@ -106,7 +106,7 @@ Client records are referenced throughout PayMyBizz:
 
 ## Deleting a Client
 
-![Client row menu showing delete option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/clients-row-menu.png)
+![Client row menu showing delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/clients-row-menu.png)
 
 To delete a client, click the three-dot menu and select **Delete**. A confirmation dialog will appear. Deleting a client is permanent and removes all associated notes.
 

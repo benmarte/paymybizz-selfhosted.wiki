@@ -1,4 +1,4 @@
-![Projects page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-page.png)
+![Projects page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-page.png)
 
 ## Project Management Overview
 
@@ -6,7 +6,7 @@ Projects help you organize work for your clients into discrete units with their 
 
 ## Creating a Project
 
-![Add project dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-add-dialog.png)
+![Add project dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-add-dialog.png)
 
 1. Navigate to **Projects** from the sidebar.
 2. Click **Add Project**.
@@ -19,7 +19,7 @@ Projects help you organize work for your clients into discrete units with their 
 
 ## Billing Types
 
-![Project billing type options](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-billing-types.png)
+![Project billing type options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-billing-types.png)
 
 Each project uses one of four billing models:
 
@@ -46,7 +46,7 @@ A single fixed fee for the entire project regardless of hours worked.
 
 ## Project Discounts
 
-![Project dialog showing discount field](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-add-dialog.png)
+![Project dialog showing discount field](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-add-dialog.png)
 
 You can apply a percentage discount to any project:
 
@@ -59,7 +59,7 @@ When time entries are logged against a project with an active discount, the disc
 
 ## Project Statuses
 
-![Projects table showing status badges](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-page.png)
+![Projects table showing status badges](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-page.png)
 
 Projects move through four statuses:
 
@@ -81,7 +81,7 @@ To change a project's status:
 
 ## Budget Tracking
 
-![Projects table showing budget column](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-page.png)
+![Projects table showing budget column](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-page.png)
 
 For projects with budgets (retainer or fixed), PayMyBizz tracks spending against the budget:
 
@@ -91,7 +91,7 @@ For projects with budgets (retainer or fixed), PayMyBizz tracks spending against
 
 ## Editing a Project
 
-![Project row menu with edit option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-row-menu.png)
+![Project row menu with edit option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-row-menu.png)
 
 1. Click the three-dot menu on the project row.
 2. Select **Edit**.
@@ -102,7 +102,7 @@ All existing time entries linked to the project retain their original rates. New
 
 ## Deleting a Project
 
-![Project row menu showing delete option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/projects-row-menu.png)
+![Project row menu showing delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-row-menu.png)
 
 Click the three-dot menu and select **Delete**. A confirmation dialog appears before the project is permanently removed.
 

@@ -63,9 +63,9 @@ When PayMyBizz starts with an empty database, the first user to sign up is autom
 3. Enter the email address and select a role
 4. Click **Send Invitation**
 
-![Team page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/team-page.png)
+![Team page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/team-page.png)
 
-![Invite member dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/team-invite-dialog.png)
+![Invite member dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/team-invite-dialog.png)
 
 The invitee receives an email with an invitation link. Invitations:
 
@@ -85,7 +85,7 @@ Admins can update any team member's display name, email address, and role direct
 3. Update their **Name**, **Email**, or **Role**
 4. Click **Save**
 
-![Edit member dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/team-edit-dialog.png)
+![Edit member dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/team-edit-dialog.png)
 
 > **Note:** The Owner role cannot be changed via the edit dialog. To transfer ownership, contact support.
 

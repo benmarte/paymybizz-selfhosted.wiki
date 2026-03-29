@@ -1,4 +1,4 @@
-![Invoices page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-page.png)
+![Invoices page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-page.png)
 
 ## Invoice Management Overview
 
@@ -6,7 +6,7 @@ Invoices are the core of PayMyBizz. You can create them from tracked time entrie
 
 ## Creating an Invoice from Time Entries
 
-![Create invoice dialog — Time Entries tab](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-create-dialog.png)
+![Create invoice dialog — Time Entries tab](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-create-dialog.png)
 
 This is the most common workflow for freelancers who track their hours:
 
@@ -24,7 +24,7 @@ The invoice is created in **Draft** status. Time entries included on the invoice
 
 ## Creating a Manual Invoice
 
-![Create invoice dialog — Manual tab](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-manual-tab.png)
+![Create invoice dialog — Manual tab](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-manual-tab.png)
 
 For fixed-price work or custom billing:
 
@@ -41,7 +41,7 @@ For fixed-price work or custom billing:
 
 ## Tax Rate Auto-Detection
 
-![Create invoice dialog showing tax rate field](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-create-dialog.png)
+![Create invoice dialog showing tax rate field](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-create-dialog.png)
 
 When you select a client, PayMyBizz checks the client's location and suggests an appropriate tax rate:
 
@@ -52,7 +52,7 @@ The suggested rate is auto-filled but you can always override it. Tax rates are 
 
 ## Invoice Templates
 
-![Invoice template buttons](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-template-buttons.png)
+![Invoice template buttons](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-template-buttons.png)
 
 Save time on recurring billing by using templates:
 
@@ -70,7 +70,7 @@ Save time on recurring billing by using templates:
 
 ## Invoice Status Flow
 
-![Invoice status tabs](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-status-tabs.png)
+![Invoice status tabs](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-status-tabs.png)
 
 Invoices move through these statuses:
 
@@ -84,7 +84,7 @@ Invoices move through these statuses:
 
 ## Sending an Invoice
 
-![Invoice row menu with send option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-row-menu.png)
+![Invoice row menu with send option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-row-menu.png)
 
 1. Find the invoice in the table.
 2. Click the three-dot menu and select **Send**.
@@ -96,14 +96,14 @@ Invoices move through these statuses:
 
 ## Viewing Invoice Details
 
-![Invoice detail page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoice-detail.png)
+![Invoice detail page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoice-detail.png)
 
 Click the **eye icon** or the invoice number to open the full invoice detail page. This page shows:
 
 - Client information and invoice number
 - All line items with descriptions, quantities, rates, and amounts
 
-![Invoice detail — line items and totals](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoice-detail-items.png)
+![Invoice detail — line items and totals](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoice-detail-items.png)
 
 - Subtotal, tax, discount, and grand total
 - Payment terms and due date
@@ -112,7 +112,7 @@ Click the **eye icon** or the invoice number to open the full invoice detail pag
 
 ## Downloading a PDF
 
-![Invoice detail totals and PDF download area](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoice-detail-totals.png)
+![Invoice detail totals and PDF download area](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoice-detail-totals.png)
 
 From the invoice detail page or the three-dot menu, click **Download PDF**. A professionally formatted PDF is generated and downloaded to your device. The PDF includes:
 
@@ -140,7 +140,7 @@ When a client pays through Stripe checkout, the invoice status is automatically 
 
 ## Marking an Invoice as Paid
 
-![Invoice row menu with mark as paid option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-row-menu.png)
+![Invoice row menu with mark as paid option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-row-menu.png)
 
 When you receive payment outside of Stripe:
 
@@ -152,7 +152,7 @@ For Stripe payments, the status updates automatically when the client pays throu
 
 ## Bulk Actions
 
-![Invoices page with bulk selection checkboxes](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-page.png)
+![Invoices page with bulk selection checkboxes](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-page.png)
 
 Select multiple invoices using the checkboxes and perform bulk operations:
 
@@ -161,6 +161,6 @@ Select multiple invoices using the checkboxes and perform bulk operations:
 
 ## Deleting an Invoice
 
-![Invoice row menu with delete option](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/invoices-row-menu.png)
+![Invoice row menu with delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-row-menu.png)
 
 Only **Draft** invoices can be deleted. Deleting an invoice unlocks any time entries that were included, making them available for future invoices.

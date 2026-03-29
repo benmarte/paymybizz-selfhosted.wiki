@@ -1,4 +1,4 @@
-![Dashboard overview](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-overview.png)
+![Dashboard overview](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-overview.png)
 
 ## Dashboard Overview
 
@@ -8,7 +8,7 @@ A **notification bell** in the header alerts you to important events such as ove
 
 ## Stats Cards
 
-![Dashboard stats cards](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-stats-cards.png)
+![Dashboard stats cards](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-stats-cards.png)
 
 Four summary cards appear at the top of the dashboard:
 
@@ -21,7 +21,7 @@ These cards give you an instant read on cash flow and workload.
 
 ## Revenue vs Expenses Chart
 
-![Revenue vs expenses chart](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-revenue-chart.png)
+![Revenue vs expenses chart](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-revenue-chart.png)
 
 A monthly bar chart that plots your revenue alongside your expenses over the past several months. This helps you spot trends in profitability at a glance.
 
@@ -31,7 +31,7 @@ A monthly bar chart that plots your revenue alongside your expenses over the pas
 
 ## Client Hours Remaining
 
-![Client hours remaining progress bars](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-client-hours.png)
+![Client hours remaining progress bars](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-client-hours.png)
 
 If you work with retainer clients who have a monthly budget, this widget shows how much of each client's allocated hours have been used.
 
@@ -43,13 +43,13 @@ If you work with retainer clients who have a monthly budget, this widget shows h
 
 ## Top Clients by Revenue
 
-![Top clients ranked by revenue](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-top-clients.png)
+![Top clients ranked by revenue](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-top-clients.png)
 
 A ranked list of your highest-revenue clients based on paid invoices. Each client is displayed with their color-coded avatar and total revenue earned. This helps you identify your most valuable relationships.
 
 ## Aging Receivables
 
-![Aging receivables buckets and overdue invoices](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-aging.png)
+![Aging receivables buckets and overdue invoices](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-aging.png)
 
 This widget groups your unpaid invoices into aging buckets:
 
@@ -65,7 +65,7 @@ Below the buckets, the most overdue invoices are listed with their invoice numbe
 
 ## Recent Invoices
 
-![Recent invoices table with status badges](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-recent-invoices.png)
+![Recent invoices table with status badges](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-recent-invoices.png)
 
 A table showing your latest invoices with:
 
@@ -78,7 +78,7 @@ Click any invoice number to navigate to its detail page.
 
 ## Recent Time Entries
 
-![Recent time tracking entries](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-recent-time.png)
+![Recent time tracking entries](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-recent-time.png)
 
 Your most recent time tracking sessions, each showing:
 
@@ -100,7 +100,7 @@ Review drafts regularly to keep your time records accurate.
 
 ## Customizing Your Dashboard
 
-![Customize widgets dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-customize-widgets.png)
+![Customize widgets dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-customize-widgets.png)
 
 You can choose which widgets appear on your dashboard:
 

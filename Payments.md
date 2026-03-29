@@ -1,4 +1,4 @@
-![Payments page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/payments-page.png)
+![Payments page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/payments-page.png)
 
 ## Payments Overview
 
@@ -6,7 +6,7 @@ The Payments page provides a central view of all payment records across your inv
 
 ## Payment Methods
 
-![Payment methods column on payments page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/payments-page.png)
+![Payment methods column on payments page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/payments-page.png)
 
 PayMyBizz supports 8 payment methods, giving your clients flexibility in how they pay:
 
@@ -23,7 +23,7 @@ PayMyBizz supports 8 payment methods, giving your clients flexibility in how the
 
 ## Recording a Payment
 
-![Record payment dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/payments-record-dialog.png)
+![Record payment dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/payments-record-dialog.png)
 
 To manually record a payment:
 
@@ -71,7 +71,7 @@ On any invoice detail page, a **Payment History** table shows all recorded payme
 
 ## Payment Summary Cards
 
-![Payment summary cards](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/payments-summary-cards.png)
+![Payment summary cards](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/payments-summary-cards.png)
 
 At the top of the Payments page, summary cards display:
 
@@ -116,7 +116,7 @@ When you send an invoice by email, the payment portal link is automatically incl
 
 ### Sharing Payment Links
 
-![Payment link dialog](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/payments-link-dialog.png)
+![Payment link dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/payments-link-dialog.png)
 
 You can also share payment links directly:
 
@@ -126,7 +126,7 @@ You can also share payment links directly:
 
 ## Payment Statuses
 
-![Payment status badges on payments page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/payments-page.png)
+![Payment status badges on payments page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/payments-page.png)
 
 Each payment record has a status:
 
@@ -141,7 +141,7 @@ Stripe payments update their status automatically. For manual payments, the stat
 
 ## Viewing Payment Details
 
-![Payments table with details](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/payments-page.png)
+![Payments table with details](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/payments-page.png)
 
 The payments table shows:
 
@@ -155,7 +155,7 @@ The payments table shows:
 
 ## Configuring Payment Methods in Settings
 
-![Payment methods settings](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-payment.png)
+![Payment methods settings](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-payment.png)
 
 You can configure which payment methods are available and set up your account details for each:
 

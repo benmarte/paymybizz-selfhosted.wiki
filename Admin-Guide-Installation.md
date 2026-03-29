@@ -102,13 +102,13 @@ docker compose pull && docker compose up -d
 4. Click **Launch Dashboard** to complete setup
 5. Create your first user account on the sign-in page
 
-![Sign in page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/signin-page.png)
+![Sign in page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/signin-page.png)
 
 The first user to sign up automatically receives the **owner** role with full admin access.
 
 All settings configured in the wizard can be changed later in **Settings**:
 
-![Settings — general configuration](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-general-defaults.png)
+![Settings — general configuration](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-general-defaults.png)
 
 ## Setting Up Field-Level Encryption (Required)
 

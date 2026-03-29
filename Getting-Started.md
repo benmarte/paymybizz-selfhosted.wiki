@@ -16,7 +16,7 @@ The wizard walks you through:
 
 After completing the wizard, you are redirected to the sign-in page to create your first account.
 
-![Settings page — configure business info anytime](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-general-defaults.png)
+![Settings page — configure business info anytime](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-general-defaults.png)
 
 **Note:** All settings configured in the wizard can be changed later in **Settings**.
 
@@ -29,18 +29,18 @@ You can sign up for PayMyBizz using one of two methods:
 
 After signing in for the first time, you are taken directly to the dashboard.
 
-![Sign in page](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/signin-page.png)
+![Sign in page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/signin-page.png)
 
 ## Onboarding Wizard
 
-![Onboarding wizard — Step 1, add your first client](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/e2e/onboarding/step-1-client.png)
+![Onboarding wizard — Step 1, add your first client](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/e2e/onboarding/step-1-client.png)
 
 The first time you reach the dashboard with no clients yet, a **two-step wizard** appears automatically to help you get started quickly:
 
 1. **Add your first client** — Enter a name, email address, and optional company name.
 2. **Create your first project** — Give the project a name and choose a billing type (Hourly, Retainer, or Fixed).
 
-![Onboarding wizard — Step 2, create your first project](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/e2e/onboarding/step-2-project.png)
+![Onboarding wizard — Step 2, create your first project](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/e2e/onboarding/step-2-project.png)
 
 The wizard creates both records and dismisses itself. If you want to skip it, click **Skip for now** — the wizard will reappear the next time you open the app until you have at least one client.
 
@@ -48,7 +48,7 @@ Once a client exists the wizard never appears again. All clients and projects ca
 
 ## Setting Up Your Business Profile
 
-![Settings page — General tab](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-page.png)
+![Settings page — General tab](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-page.png)
 
 If you completed the Setup Wizard, your business profile is already configured. You can make changes at any time in Settings.
 
@@ -66,7 +66,7 @@ Before you send your first invoice, configure your business details so they appe
 
 ## Quick Tour of the Dashboard
 
-![Dashboard overview showing widgets and business summary](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/dashboard-overview.png)
+![Dashboard overview showing widgets and business summary](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/dashboard-overview.png)
 
 Your dashboard is the home screen of PayMyBizz. It shows real-time business data across customizable widgets:
 
@@ -83,7 +83,7 @@ You can hide or show any widget by clicking the **Customize Widgets** button in 
 
 ## Navigating the Sidebar
 
-![Sidebar navigation](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/sidebar-navigation.png)
+![Sidebar navigation](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/sidebar-navigation.png)
 
 The sidebar provides quick access to every section of the app:
 
@@ -103,7 +103,7 @@ The sidebar provides quick access to every section of the app:
 
 ## Using Global Search
 
-![Global search command palette](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/search-palette.png)
+![Global search command palette](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/search-palette.png)
 
 Press **Cmd+K** (Mac) or **Ctrl+K** (Windows/Linux) to open the command palette. From here you can:
 
@@ -120,7 +120,7 @@ Press **Cmd+/** or **Ctrl+/** to view all available keyboard shortcuts at any ti
 
 ## Securing Your Account
 
-![Settings security and two-factor authentication](https://raw.githubusercontent.com/benmarte/paymybizz/main/docs/content/images/settings-security.png)
+![Settings security and two-factor authentication](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/settings-security.png)
 
 For added security, enable two-factor authentication:
 
