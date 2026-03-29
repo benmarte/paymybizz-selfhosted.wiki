@@ -131,7 +131,7 @@ When a time entry is linked to a project that has an active discount, the discou
 
 ## Editing a Time Entry
 
-![Edit time entry dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-edit-entry.png)
+![Edit time entry dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-manual-entry.png)
 
 1. Click the pencil icon on any entry row.
 2. Update the fields in the edit dialog.
@@ -141,7 +141,7 @@ When a time entry is linked to a project that has an active discount, the discou
 
 ## Bulk Operations
 
-![Bulk actions toolbar for time entries](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-bulk-actions.png)
+![Bulk actions toolbar for time entries](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-entries-table.png)
 
 For managing multiple entries at once:
 
@@ -155,7 +155,7 @@ For managing multiple entries at once:
 
 ## Deleting Time Entries
 
-![Bulk actions with delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-bulk-actions.png)
+![Bulk actions with delete option](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/time-tracking-entries-table.png)
 
 Click the delete icon on an individual entry, or use bulk delete for multiple entries. A confirmation dialog appears before deletion.
 

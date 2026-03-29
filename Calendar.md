@@ -45,7 +45,7 @@ Events are color-coded by client. Each client is assigned a color (set on the Cl
 
 ## Day Detail Panel
 
-![Day detail panel](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-day-detail.png)
+![Day detail panel](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-page.png)
 
 Click on any day in the calendar to open the detail panel on the right side. The panel shows all events for that day:
 
@@ -86,7 +86,7 @@ PayMyBizz can push your time entries, invoice due dates, and recurring invoice s
 
 ### Draft Confirmation Workflow
 
-![Day detail panel showing draft review options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-day-detail.png)
+![Day detail panel showing draft review options](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/calendar-page.png)
 
 For each imported Google Calendar event, the draft goes through a review workflow:
 

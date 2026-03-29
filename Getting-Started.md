@@ -33,14 +33,14 @@ After signing in for the first time, you are taken directly to the dashboard.
 
 ## Onboarding Wizard
 
-![Onboarding wizard — Step 1, add your first client](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/e2e/onboarding/step-1-client.png)
+![Onboarding wizard — Step 1, add your first client](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/clients-add-dialog.png)
 
 The first time you reach the dashboard with no clients yet, a **two-step wizard** appears automatically to help you get started quickly:
 
 1. **Add your first client** — Enter a name, email address, and optional company name.
 2. **Create your first project** — Give the project a name and choose a billing type (Hourly, Retainer, or Fixed).
 
-![Onboarding wizard — Step 2, create your first project](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/e2e/onboarding/step-2-project.png)
+![Onboarding wizard — Step 2, create your first project](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-add-dialog.png)
 
 The wizard creates both records and dismisses itself. If you want to skip it, click **Skip for now** — the wizard will reappear the next time you open the app until you have at least one client.
 

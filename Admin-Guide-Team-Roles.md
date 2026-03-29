@@ -85,7 +85,7 @@ Admins can update any team member's display name, email address, and role direct
 3. Update their **Name**, **Email**, or **Role**
 4. Click **Save**
 
-![Edit member dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/team-edit-dialog.png)
+![Edit member dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/team-page.png)
 
 > **Note:** The Owner role cannot be changed via the edit dialog. To transfer ownership, contact support.
 
