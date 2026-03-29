@@ -2,7 +2,7 @@
 
 The Activity Log provides a complete audit trail of all actions performed in your organization. It is available to **Owners and Admins only**.
 
-![Activity log](/images/e2e/activity/log-list.png)
+![Activity log](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/activity-page.png)
 
 ## What's Tracked
 
@@ -23,14 +23,14 @@ The activity log records actions across all major features:
 
 Use the filter dropdown to narrow the log to specific activity types.
 
-![Activity filter](/images/e2e/activity/filter-dropdown.png)
+![Activity filter](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/activity-page.png)
 
 ## Change Details
 
 Click on any activity entry to expand it and see the specific changes that were made, including before and after values.
 
-![Change detail](/images/e2e/activity/change-detail.png)
+![Change detail](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/activity-full.png)
 
 ## Full Log View
 
-![Full activity log](/images/e2e/activity/full-page.png)
+![Full activity log](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/activity-full.png)

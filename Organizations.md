@@ -6,7 +6,7 @@ PayMyBizz supports multi-organization management. You can belong to multiple org
 
 When you first sign in with access to multiple organizations, you'll see the organization selection page.
 
-![Organization selection page](/images/e2e/organizations/select-page.png)
+![Organization selection page](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/sidebar-navigation.png)
 
 Each card shows:
 - Organization name
@@ -18,11 +18,11 @@ Click an organization to enter it.
 
 Use the organization switcher in the sidebar to switch between organizations without signing out.
 
-![Organization switcher](/images/e2e/organizations/switcher.png)
+![Organization switcher](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/sidebar-navigation.png)
 
 Click the switcher to see all your organizations and switch instantly.
 
-![Organization switcher dropdown](/images/e2e/organizations/switcher-dropdown.png)
+![Organization switcher dropdown](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/sidebar-navigation.png)
 
 ## Roles Per Organization
 
