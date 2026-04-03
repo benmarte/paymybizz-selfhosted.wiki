@@ -2,7 +2,7 @@
 
 ## Project Management Overview
 
-Projects help you organize work for your clients into discrete units with their own billing terms, budgets, and discounts. Every project is linked to a client and can be referenced when tracking time or creating invoices.
+Projects help you organize work for your clients into discrete units with their own billing terms and budgets. Every project is linked to a client and can be referenced when tracking time or creating invoices.
 
 ## Creating a Project
 
@@ -44,18 +44,17 @@ A single fixed fee for the entire project regardless of hours worked.
 - **Budget** — The total project price.
 - Time tracking is still available for your own records but does not affect the billed amount.
 
-## Project Discounts
+## Client-Level Discounts
 
-![Project dialog showing discount field](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/projects-add-dialog.png)
+Discounts are no longer set per-project. They are configured on the **Client** record and apply across all retainer invoices for that client.
 
-You can apply a percentage discount to any project:
+To set a discount for a client:
 
-1. In the project creation or edit dialog, enter a **Discount** percentage (e.g., 10).
-2. Optionally set a **Discount End Date** — the discount automatically stops applying after this date.
+1. Go to **Clients** and edit the client.
+2. In the **Billing** tab, enter a **Discount (%)** value (e.g., `39.3` for 39.3%).
+3. Optionally set a **Discount Expires** date — the discount stops applying after this date.
 
-When time entries are logged against a project with an active discount, the discount is applied automatically to the calculated amount. This is useful for promotional rates or introductory pricing.
-
-**Tip:** If you set a discount end date, the discount will not apply to time entries logged after that date. The rate reverts to the standard project or client rate.
+See the [Clients guide](./clients.mdx) for full details on how the discount affects retainer invoice totals.
 
 ## Project Statuses
 
@@ -112,5 +111,5 @@ Click the three-dot menu and select **Delete**. A confirmation dialog appears be
 
 - **Use projects for every engagement** — Even small jobs benefit from project-level tracking so you can see profitability per project.
 - **Set budgets early** — Configure the budget when creating the project so you can monitor spending from the start.
-- **Use discounts with end dates** — For trial rates or introductory pricing, always set an end date so billing automatically reverts to normal.
+- **Use client discounts with end dates** — For trial rates or introductory pricing, set a discount expiry date on the client record so billing automatically reverts to the standard rate.
 - **Mark projects as Completed** — When work is done, update the status rather than deleting. This preserves historical data for reports.

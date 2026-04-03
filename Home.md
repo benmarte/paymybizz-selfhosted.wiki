@@ -10,6 +10,7 @@
 - [[Dashboard|Dashboard]]
 - [[Expenses|Expenses]]
 - [[Getting Started|Getting-Started]]
+- [[Import|Import]]
 - [[Invoices|Invoices]]
 - [[Offline Pwa|Offline-Pwa]]
 - [[Organizations|Organizations]]

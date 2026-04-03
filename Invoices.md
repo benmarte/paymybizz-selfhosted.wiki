@@ -39,6 +39,22 @@ For fixed-price work or custom billing:
 6. Configure tax rate, notes, payment terms, and discount.
 7. Click **Create Invoice**.
 
+## Retainer Invoices — Subtotal, Discount, and Total
+
+When creating an invoice for a client who has a **Discount (%)** set on their record, the invoice totals section uses a three-line layout:
+
+| Line | Description |
+|------|-------------|
+| **Subtotal** | Full-rate value of all tracked work included on the invoice |
+| **Discount** | The client's discount percentage applied to the subtotal (e.g., −39.3%) |
+| **Total** | Subtotal minus discount — always floored at the client's monthly retainer amount |
+
+This means a client on a $5,000/month retainer with a 39.3% discount will never receive an invoice below $5,000, even if the discount would bring the calculated total lower.
+
+The discount is sourced from the client record (`discountPercent` field) and is applied automatically when the invoice is created. If the client's discount has expired (past the **Discount Expires** date), it will not appear.
+
+![Invoice detail — subtotal, discount, and total](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoice-detail-discount-totals.png)
+
 ## Tax Rate Auto-Detection
 
 ![Create invoice dialog showing tax rate field](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/invoices-create-dialog.png)

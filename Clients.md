@@ -34,6 +34,12 @@ The Clients page is where you manage everyone you do business with. Each client 
 - **Hourly Rate** — The default rate used when you track time for this client. Individual projects can override this rate.
 - **Monthly Budget** — Set a retainer amount. PayMyBizz calculates available hours based on this budget and the hourly rate, and tracks usage on the dashboard.
 - **Currency** — Choose from 25+ supported currencies (USD, EUR, GBP, CAD, AUD, JPY, CHF, CNY, KRW, BRL, MXN, INR, and more).
+- **Discount (%)** — A percentage discount applied automatically to retainer invoices for this client. For example, entering `39.3` gives a 39.3% discount. The invoice shows the full-rate tracked work as the subtotal, deducts the discount, and floors the total at the monthly retainer amount.
+- **Discount Expires** — An optional date (YYYY-MM-DD) after which the discount no longer applies. Leave blank for no expiry. The discount is automatically removed from invoice calculations after this date.
+
+![Client edit dialog with discount field](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/client-edit-discount.png)
+
+> **Note:** The discount is a client-level setting — it applies across all retainer invoices for this client. It is no longer set per-project.
 
 ![Edit client dialog](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/client-edit-dialog.png)
 

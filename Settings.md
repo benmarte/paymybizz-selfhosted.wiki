@@ -246,7 +246,7 @@ Your encryption key protects sensitive data at rest (OAuth tokens, payment crede
 
 You can skip the key backup dialog if you already have your key saved.
 
-### Importing Data
+### Importing Data (Legacy — same-format restore)
 
 Click **Import Data** and select a `.zip` or `.json` export file. An import dialog appears:
 
@@ -262,3 +262,47 @@ If you are importing an export from a **different server** (one with a different
 Leave the migration key blank if importing from the same server.
 
 **Tip:** Schedule regular exports (e.g., monthly or quarterly) as a backup strategy. This ensures you always have a copy of your data outside of PayMyBizz.
+
+### Universal Import (from QuickBooks, FreshBooks, Harvest, or CSV)
+
+The **Universal Import** wizard lets you migrate data from external tools into PayMyBizz without manual data entry. It accepts CSV, Excel (`.xlsx`/`.xls`), and JSON files.
+
+![Import wizard — Step 1 upload](https://raw.githubusercontent.com/benmarte/paymybizz-selfhosted/main/docs/images/import-wizard-step1.png)
+
+To launch it, click **Import Data** → **Universal Import** from the Data tab, or navigate directly to **Settings → Import**.
+
+#### Step 1 — Upload
+
+Drag-and-drop your file onto the upload zone, or click **Browse Files** to select it. Supported formats: `.csv`, `.xlsx`, `.xls`, `.json`.
+
+PayMyBizz automatically detects whether your file came from **QuickBooks**, **FreshBooks**, or **Harvest** and shows a confirmation banner. Unknown formats are also accepted.
+
+#### Step 2 — Select Entities
+
+Choose which data types to import:
+
+| Entity | Description |
+|--------|-------------|
+| Clients | Contact records and billing rates |
+| Projects | Project definitions linked to clients |
+| Invoices | Invoice headers and line items |
+| Time Entries | Tracked time records |
+| Expenses | Expense records |
+
+For detected apps, relevant entities are pre-checked automatically.
+
+#### Step 3 — Map Fields
+
+Review the column-to-field mapping table. Each row shows your source column, the target PayMyBizz field, and a confidence indicator. Adjust any mapping that needs correction before proceeding.
+
+#### Step 4 — Preview and Conflict Resolution
+
+See a summary of how many records will be imported per entity. Records that already exist in your org (matched by client email or invoice number) are flagged as conflicts. For each conflict you can choose to:
+
+- **Skip** — leave the existing record unchanged
+- **Merge** — update the existing record with imported values
+- **Replace** — overwrite the existing record entirely
+
+#### Step 5 — Progress
+
+The import runs and shows live progress. When complete, a summary shows records created, updated, and skipped. Any errors are listed and can be downloaded as a `.txt` log file for review.
