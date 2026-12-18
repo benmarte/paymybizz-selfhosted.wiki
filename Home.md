@@ -32,6 +32,7 @@
 - [[Installation|Admin-Guide-Installation]]
 - [[Local Development|Admin-Guide-Local-Development]]
 - [[Local Docker|Admin-Guide-Local-Docker]]
+- [[Mcp Api|Admin-Guide-Mcp-Api]]
 - [[Stripe Setup|Admin-Guide-Stripe-Setup]]
 - [[Team Roles|Admin-Guide-Team-Roles]]
 - [[Updating|Admin-Guide-Updating]]
